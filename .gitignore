@@ -1,0 +1,46 @@
+# ✅ Node
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ✅ Build & Outputs
+dist/
+build/
+out/
+.next/
+.next/**
+coverage/
+storybook-static/
+
+# ✅ Storybook Cache
+.storybook-out/
+.storybook-cache/
+
+# ✅ Environment & Local Config
+.env
+.env.*.local
+*.local
+
+# ✅ Logs
+*.log
+logs/
+lerna-debug.log
+
+# ✅ Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ✅ OS Files
+.DS_Store
+Thumbs.db
+
+# ✅ TypeScript
+*.tsbuildinfo
+
+# ✅ Misc Monorepo Artifacts
+turbo/
